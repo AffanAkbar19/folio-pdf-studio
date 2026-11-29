@@ -1,6 +1,28 @@
+<div align="center">
+
 # Folio
 
-**Folio** (`com.foliopdf.studio`) is a local-first, flagship-grade Android PDF & document studio built with Kotlin, Jetpack Compose, and Material 3. Designed for speed, clarity, and privacy, Folio processes all documents on-device with zero telemetry, zero ads, and full Storage Access Framework (SAF) compliance.
+**A local-first, flagship-grade Android PDF & document studio — zero telemetry, zero ads, full SAF compliance.**
+
+<p>
+  <img src="https://img.shields.io/badge/Android-API%2036-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android API 36" />
+  <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin 2.0.21" />
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/License-MIT-111111?style=flat-square" alt="MIT License" />
+  <img src="https://img.shields.io/badge/Release-v2.3.0-0A66C2?style=flat-square" alt="Release v2.3.0" />
+</p>
+
+<p>
+  <a href="https://github.com/AffanAkbar19/folio-pdf-studio/releases/latest">
+    <img src="https://img.shields.io/badge/Download%20APK-v2.3.0%20Release-111111?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Download Folio v2.3.0 APK" />
+  </a>
+</p>
+
+<p>
+  <img src="docs/folio-showcase.jpg" alt="Folio Android PDF & Document Studio Showcase" width="100%" />
+</p>
+
+</div>
 
 ---
 
