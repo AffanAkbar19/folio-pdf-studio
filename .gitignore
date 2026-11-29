@@ -1,0 +1,30 @@
+# Signing & Secrets (NEVER commit)
+keystore/
+*.jks
+*.keystore
+*.p12
+keystore.properties
+
+# Local machine configuration
+local.properties
+
+# Build outputs
+build/
+*/build/
+*/*/build/
+*.apk
+*.aab
+
+# Gradle, Kotlin & IDE caches
+.gradle/
+.kotlin/
+.idea/
+*.iml
+.cxx/
+captures/
+.navigation/
+.externalNativeBuild/
+
+# OS metadata
+.DS_Store
+Thumbs.db

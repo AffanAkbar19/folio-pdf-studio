@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude all Vault encrypted files, Tink Keystore keysets, DataStore prefs, drafts & caches -->
+    <exclude domain="file" path="vault/" />
+    <exclude domain="file" path="vault_locks.enc" />
+    <exclude domain="file" path="vault_locks.json" />
+    <exclude domain="file" path="drafts/" />
+    <exclude domain="file" path="datastore/" />
+    <exclude domain="sharedpref" path="folio_tink_keyset_prefs.xml" />
+    <exclude domain="database" path="." />
+</full-backup-content>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="vault/" />
+        <exclude domain="file" path="vault_locks.enc" />
+        <exclude domain="file" path="vault_locks.json" />
+        <exclude domain="file" path="drafts/" />
+        <exclude domain="file" path="datastore/" />
+        <exclude domain="sharedpref" path="folio_tink_keyset_prefs.xml" />
+        <exclude domain="database" path="." />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="vault/" />
+        <exclude domain="file" path="vault_locks.enc" />
+        <exclude domain="file" path="vault_locks.json" />
+        <exclude domain="file" path="drafts/" />
+        <exclude domain="file" path="datastore/" />
+        <exclude domain="sharedpref" path="folio_tink_keyset_prefs.xml" />
+        <exclude domain="database" path="." />
+    </device-transfer>
+</data-extraction-rules>

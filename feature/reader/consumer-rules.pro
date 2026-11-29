@@ -1,0 +1,1 @@
+# Feature reader consumer rules
